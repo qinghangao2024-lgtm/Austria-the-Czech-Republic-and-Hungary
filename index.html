@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>奥匈捷三国12日深度旅行攻略 · 2026｜布达佩斯→维也纳→萨尔茨堡→布拉格</title>
+<style>
+:root{
+  --gold:#b8860b;--gold-light:#f0d78c;--bg:#fdfaf3;--bg-card:#fffef9;
+  --text:#2c2416;--text-muted:#6b5e4a;--border:#e0d5c0;
+  --red:#c0392b;--green:#277c4a;--blue:#1a5c7a;
+  --buda:#c0392b;--wien:#b8860b;--salz:#277c4a;--praha:#1a5c7a;
+  --radius:10px;--shadow:0 2px 12px rgba(0,0,0,.06);--nav-h:56px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.85;padding-top:var(--nav-h)}
+.navbar{position:fixed;top:0;left:0;right:0;z-index:100;height:var(--nav-h);background:#1a1a2e;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 12px rgba(0,0,0,.3);gap:2px}
+.navbar .brand{font-weight:800;font-size:.88em;letter-spacing:1px;margin-right:14px;white-space:nowrap;opacity:.85}
+.navbar a{background:transparent;color:#bbb;border:none;padding:8px 13px;font-size:.82em;cursor:pointer;border-radius:6px;transition:.2s;font-family:inherit;white-space:nowrap;text-decoration:none}
+.navbar a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.navbar a.active{color:#fff;background:rgba(255,255,255,.14);font-weight:700}
+.navbar .tab-budget{color:#f0d78c!important}
+.hero{background:linear-gradient(135deg,#1a1a2e 0,#16213e 50%,#0f3460 100%);color:#fff;padding:40px 20px 32px;text-align:center}
+.hero h1{font-size:2.2em;margin-bottom:6px;letter-spacing:2px}
+.hero .sub{font-size:1.02em;opacity:.85;font-weight:300}
+.hero .flags{font-size:1.6em;margin-top:6px}
+.container{max-width:920px;margin:0 auto;padding:0 20px 60px}
+.tab-content{display:none}
+.tab-content:last-of-type{display:block}
+.tab-content:target{display:block}
+.tab-content:target~.tab-content:last-of-type{display:none}
+.tab-content.active{display:block}
+section{background:var(--bg-card);border-radius:var(--radius);box-shadow:var(--shadow);padding:30px 34px;margin-bottom:24px;border-left:4px solid var(--gold)}
+section.buda{border-left-color:var(--buda)} section.wien{border-left-color:var(--wien)} section.salz{border-left-color:var(--salz)} section.praha{border-left-color:var(--praha)}
+h2{font-size:1.5em;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--border);display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+h3{font-size:1.12em;margin:18px 0 8px;color:#3d3020}
+p{margin-bottom:8px}
+.tw{overflow-x:auto;margin:9px 0}
+table{width:100%;border-collapse:collapse;font-size:.88em;min-width:460px}
+thead{background:linear-gradient(135deg,#f5f0e0,#efe5d0)}
+th{padding:9px 10px;text-align:left;font-weight:700;font-size:.8em;text-transform:uppercase;letter-spacing:.5px;color:var(--text-muted);border-bottom:2px solid var(--gold-light)}
+td{padding:7px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+tr:last-child td{border-bottom:none} tbody tr:hover{background:#fdf9f0}
+.timeline{margin:10px 0}
+.tl-item{display:flex;align-items:baseline;gap:8px;padding:6px 3px;border-bottom:1px dotted var(--border);flex-wrap:wrap}
+.tl-item:last-child{border-bottom:none}
+.tl-time{font-family:"Cascadia Code","Fira Code","JetBrains Mono","Consolas",monospace;font-weight:700;font-size:.84em;color:var(--gold);min-width:50px;white-space:nowrap}
+.tl-body{flex:1;min-width:200px}
+.tl-body .tl-main{font-weight:500}
+.tl-body .tl-sub{font-size:.83em;color:var(--text-muted);margin-top:1px}
+.tl-body .tl-transit{font-size:.82em;color:#1a7a5c;margin-top:1px}
+.tl-map{font-size:.8em;text-decoration:none;color:#d35400;white-space:nowrap;opacity:.7;transition:opacity .15s}
+.tl-map:hover{opacity:1;color:#e67e22}
+.tl-period{font-weight:800;font-size:.8em;letter-spacing:1px;text-transform:uppercase;color:var(--text-muted);padding:9px 3px 3px;border-bottom:1px solid var(--border);margin-top:4px}
+.pace-toggle{display:inline-flex;gap:0;border-radius:20px;overflow:hidden;border:1px solid var(--border);margin-bottom:10px}
+.pace-toggle button{border:none;padding:5px 16px;font-size:.82em;cursor:pointer;background:#fff;color:var(--text-muted);font-family:inherit;transition:.2s}
+.pace-toggle button.active{background:var(--gold);color:#fff;font-weight:700}
+.schedule-variant{display:none}
+.schedule-variant.active{display:block}
+.badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:.74em;font-weight:700;letter-spacing:.5px;text-transform:uppercase;color:#fff;margin-right:5px}
+.b-buda{background:var(--buda)} .b-wien{background:var(--wien)} .b-salz{background:var(--salz)} .b-praha{background:var(--praha)} .b-train{background:#666}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:10px 0}
+.card{background:linear-gradient(135deg,#fdfaf3,#f8f2e0);border-radius:var(--radius);padding:15px;text-align:center;border:1px solid var(--border)}
+.card .amt{font-size:1.6em;font-weight:800;color:var(--gold)} .card .lbl{color:var(--text-muted);font-size:.8em;display:block;margin-top:2px}
+.tip{background:#fef9e7;border:1px solid #f9e79f;border-radius:var(--radius);padding:11px 15px;margin:9px 0;font-size:.91em}
+.warn{background:#fdedec;border:1px solid #f5b7b1;border-radius:var(--radius);padding:11px 15px;margin:9px 0;font-size:.91em}
+blockquote{background:#fffdf5;border-left:4px solid var(--gold-light);padding:12px 15px;margin:10px 0;border-radius:0 var(--radius) var(--radius) 0;color:var(--text-muted)}
+a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline;color:var(--gold)}
+.photo-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px;margin:8px 0}
+.pt{background:#fdfaf3;border-radius:8px;padding:10px;text-align:center;border:1px solid var(--border);font-size:.85em}
+.pt .t{font-weight:700;color:var(--gold)} .pt .s{font-weight:600;margin:2px 0} .pt .l{color:var(--text-muted);font-size:.78em}
+hr{border:none;border-top:1px solid var(--border);margin:18px 0}
+
+/* Budget table editable cells */
+.budget-table td.num{text-align:left;font-family:"Cascadia Code","Fira Code","Consolas",monospace;font-size:.85em;min-width:70px}
+.budget-table td.num[contenteditable="true"]{background:#fffef5;border-radius:4px;padding:4px 8px;cursor:text;transition:background .15s}
+.budget-table td.num[contenteditable="true"]:hover{background:#fffde0}
+.budget-table td.num[contenteditable="true"]:focus{background:#fff9c4;outline:2px solid var(--gold-light);outline-offset:-2px}
+.budget-table tr.total-row{background:#fdf8e8;font-weight:700}
+.budget-table tr.grand-row{background:#eaf7ea;font-weight:700;font-size:1.05em}
+.budget-table tr.subtotal-row{background:#fafaf0;font-weight:600}
+
+footer{text-align:center;padding:30px 20px;color:var(--text-muted);font-size:.83em}
+
+@media(max-width:768px){
+  .hero h1{font-size:1.35em} section{padding:18px 14px}
+  .navbar{gap:0;overflow-x:auto;justify-content:flex-start;padding:0 3px}
+  .navbar .brand{font-size:.7em;margin-right:4px}
+  .navbar a{padding:6px 8px;font-size:.72em}
+  .tl-item{flex-direction:column;gap:2px;padding:7px 0}
+  .tl-time{min-width:auto} .tl-map{align-self:flex-end}
+  .cards{grid-template-columns:1fr 1fr}
+}
+@media print{body{background:#fff;padding-top:0}.navbar{display:none}section{box-shadow:none;border:1px solid #ddd;break-inside:avoid}.tab-content{display:block!important}.schedule-variant{display:block!important}.pace-toggle{display:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="navbar" id="navbar">
+  <span class="brand">🗺️ 奥匈捷攻略</span>
+  <a href="#tab-overview" class="active" data-tab="overview">📋 总览</a>
+  <a href="#tab-budapest" data-tab="budapest">🇭🇺 布达佩斯</a>
+  <a href="#tab-vienna" data-tab="vienna">🇦🇹 维也纳</a>
+  <a href="#tab-salzburg" data-tab="salzburg">🏔️ 萨尔茨堡+湖区</a>
+  <a href="#tab-prague" data-tab="prague">🇨🇿 布拉格</a>
+  <a href="#tab-budget" data-tab="budget" class="tab-budget">💰 预算</a>
+  <a href="#tab-tips" data-tab="tips">💡 出行Tips</a>
+</nav>
+
+<div class="hero">
+  <h1>🏰 奥匈捷三国 · 12日慢游攻略</h1>
+  <div class="sub">2026年9月24日 — 10月5日 · 布达佩斯 → 维也纳 → 萨尔茨堡湖区 → 布拉格</div>
+  <div class="flags">🇭🇺 🚂 🇦🇹 🚂 🇨🇿 &nbsp;|&nbsp; 👥 4人出行</div>
+</div>
+
+
+<!-- ═══════════════ TAB: BUDAPEST ═══════════════ -->
+<div class="tab-content" id="tab-budapest"><div class="container">
+
+<section class="buda">
+  <h2><span class="badge b-buda">Day 1</span> 9月24日 周四 · 抵达布达佩斯 🌙</h2>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">18:40</span><span class="tl-body"><span class="tl-main">✈️ 抵达布达佩斯李斯特国际机场 BUD</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Budapest+Airport+BUD" target="_blank">📍机场</a></div>
+    <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">取行李，买 100E 机场大巴票（2,500 HUF/人）</span><span class="tl-transit">🚌 100E 机场大巴 → Deák Ferenc tér，35-45分钟，直达</span><span class="tl-sub">紫色 BKK 售票机或 BudapestGO App 购票，普通公交票不能用</span></span></div>
+    <div class="tl-item"><span class="tl-time">19:45</span><span class="tl-body"><span class="tl-main">抵达 Deák Ferenc tér</span><span class="tl-transit">🚶 步行4分钟（300m）→ Prestige Hotel Budapest</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Prestige+Hotel+Budapest" target="_blank">📍酒店</a></div>
+    <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🏨 入住 Prestige Hotel Budapest</span></span></div>
+    <div class="tl-item"><span class="tl-time">20:30</span><span class="tl-body"><span class="tl-main">🌃 多瑙河夜景散步（困了就直接睡）</span><span class="tl-transit">🚶 酒店出门左转 → 链桥 3分钟</span><span class="tl-sub">时差：当地时间 20:30 = 北京次日 02:30，量力而行</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Széchenyi+Chain+Bridge+Budapest" target="_blank">📍链桥</a></div>
+  </div>
+  <div class="warn">不要在机场换汇！到达厅 OTP 银行 ATM 取 40,000 HUF（≈€100）够四人第一晚用。</div>
+</section>
+
+<section class="buda">
+  <h2><span class="badge b-buda">Day 2</span> 9月25日 周五 · 布达城堡山 + 佩斯精华 🏰</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="buda-d2">🛌 轻松版</button>
+    <button data-pace="full" data-day="buda-d2">⚡ 充实版</button>
+  </div>
+
+  <div class="schedule-variant active" id="buda-d2-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">出发去布达侧</span><span class="tl-transit">🚶 酒店 → Deák tér（4分钟）→ 🚇 M2地铁 → Batthyány tér（2站，3分钟）→ 🚶 步行上城堡山 8分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">09:30</span><span class="tl-body"><span class="tl-main">🏰 渔人堡 Halászbástya（上层 €4）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Halászbástya+Budapest" target="_blank">📍地图</a></div>
+      <div class="tl-item"><span class="tl-time">10:30</span><span class="tl-body"><span class="tl-main">⛪ 马加什教堂（€5）</span><span class="tl-transit">🚶 渔人堡隔壁，20米</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Mátyás-templom+Budapest" target="_blank">📍地图</a></div>
+      <div class="tl-item"><span class="tl-time">11:30</span><span class="tl-body"><span class="tl-main">🚶 布达城堡山城墙漫步，多瑙河全景</span></span></div>
+      <div class="tl-item"><span class="tl-time">12:30</span><span class="tl-body"><span class="tl-main">🍰 午餐：Ruszwurm Cukrászda（1827年开业）</span><span class="tl-transit">🚶 渔人堡步行3分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Ruszwurm+Cukrászda+Budapest" target="_blank">📍餐厅</a></div>
+      <div class="tl-item"><span class="tl-time">14:00</span><span class="tl-body"><span class="tl-main">🌉 步行过塞切尼链桥 → 佩斯侧</span><span class="tl-transit">🚶 城堡山下山 → 链桥步行过河，全程15分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">14:30</span><span class="tl-body"><span class="tl-main">⛪ 圣伊什特万圣殿（登顶 €10）</span><span class="tl-transit">🚶 链桥佩斯端步行10分钟（800m）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Szent+István+Bazilika+Budapest" target="_blank">📍圣殿</a></div>
+      <div class="tl-item"><span class="tl-time">16:00</span><span class="tl-body"><span class="tl-main">🏛️ 国会大厦内部导览（€12，提前预约！）</span><span class="tl-transit">🚋 Tram 2 多瑙河沿线，圣殿→国会大厦 2站 5分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Hungarian+Parliament+Budapest" target="_blank">📍国会大厦</a></div>
+      <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">多瑙河畔散步，自由桥方向</span></span></div>
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍽️ 晚餐：Gettó Gulyás（人均 €15）</span><span class="tl-transit">🚶 国会大厦步行12分钟或 🚇 M2 Deák tér 方向 1站</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Gettó+Gulyás+Budapest" target="_blank">📍餐厅</a></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="buda-d2-full">
+    <div class="tl-period">🌅 上午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">07:00</span><span class="tl-body"><span class="tl-main">出发去布达侧</span><span class="tl-transit">🚇 M2 Deák tér → Batthyány tér（3分钟）→ 🚶 上山 8分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">07:30</span><span class="tl-body"><span class="tl-main">🏰 渔人堡看日出/晨光（上层 9:00 前免费！）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Halászbástya+Budapest" target="_blank">📍地图</a></div>
+      <div class="tl-item"><span class="tl-time">08:30</span><span class="tl-body"><span class="tl-main">⛪ 马加什教堂（€5）</span></span></div>
+      <div class="tl-item"><span class="tl-time">09:30</span><span class="tl-body"><span class="tl-main">布达城堡 + 城堡山城墙漫步</span></span></div>
+    </div>
+    <div class="tl-period">🌤️ 下午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">11:30</span><span class="tl-body"><span class="tl-main">🌉 链桥步行过河 → 佩斯侧</span><span class="tl-transit">🚶 下山 + 过桥 15分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">12:00</span><span class="tl-body"><span class="tl-main">🍽️ 午餐：中央市场大厅（Gulyás 炖牛肉 €8）</span><span class="tl-transit">🚋 Tram 2 多瑙河沿线 5站 8分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Central+Market+Hall+Budapest" target="_blank">📍市场</a></div>
+      <div class="tl-item"><span class="tl-time">13:30</span><span class="tl-body"><span class="tl-main">自由桥拍照</span><span class="tl-transit">🚶 市场出门即到</span></span></div>
+      <div class="tl-item"><span class="tl-time">14:30</span><span class="tl-body"><span class="tl-main">🚋 Tram 2 多瑙河畔电车（欧洲最美电车线）</span></span></div>
+      <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">⛪ 圣伊什特万圣殿（登顶 €10）</span></span></div>
+      <div class="tl-item"><span class="tl-time">17:00</span><span class="tl-body"><span class="tl-main">🏛️ 国会大厦导览（€12）</span></span></div>
+    </div>
+    <div class="tl-period">🌙 晚上</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🚢 多瑙河夜游船（€35-45，含香槟）</span></span></div>
+      <div class="tl-item"><span class="tl-time">21:00</span><span class="tl-body"><span class="tl-main">🍽️ Gettó Gulyás 晚餐</span></span></div>
+    </div>
+  </div>
+
+  <div class="warn"><strong>国会大厦英文导览非常抢手！</strong>立刻去 <a href="https://jegymester.hu" target="_blank">jegymester.hu</a> 订 9/25 的票。</div>
+  <h4>📸 摄影</h4>
+  <div class="photo-row">
+    <div class="pt"><div class="t">上午</div><div class="s">渔人堡拱窗</div><div class="l">24-70mm · 国会背景</div></div>
+    <div class="pt"><div class="t">正午</div><div class="s">城堡山城墙</div><div class="l">广角 · 多瑙河全景</div></div>
+    <div class="pt"><div class="t">傍晚</div><div class="s">链桥佩斯侧</div><div class="l">金色时刻 · 城堡山被照亮</div></div>
+    <div class="pt"><div class="t">夜晚</div><div class="s">夜游船甲板</div><div class="l">高感 · 国会灯光倒影</div></div>
+  </div>
+</section>
+
+<section class="buda">
+  <h2><span class="badge b-buda">Day 3</span> 9月26日 周六 · 温泉 + 废墟酒吧 ♨️</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="buda-d3">🛌 轻松版</button>
+    <button data-pace="full" data-day="buda-d3">⚡ 充实版</button>
+  </div>
+
+  <div class="schedule-variant active" id="buda-d3-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">♨️ 塞切尼温泉 Széchenyi Fürdő（€18-22）</span><span class="tl-transit">🚇 酒店 → Deák tér → 🟡 M1 黄线 → Széchenyi fürdő（6站，12分钟）</span><span class="tl-sub">欧洲最大温泉，18个池子。带拖鞋+浴巾！</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Széchenyi+Thermal+Bath+Budapest" target="_blank">📍地图</a></div>
+      <div class="tl-item"><span class="tl-time">12:00</span><span class="tl-body"><span class="tl-main">英雄广场 + Vajdahunyad 城堡</span><span class="tl-transit">🚶 温泉出口步行3分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Heroes+Square+Budapest" target="_blank">📍广场</a></div>
+      <div class="tl-item"><span class="tl-time">13:00</span><span class="tl-body"><span class="tl-main">🍽️ 午餐：中央市场大厅（Gulyás €8）</span><span class="tl-transit">🚇 M1 → Deák tér 换 M3 → Kálvin tér（共8站，15分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Central+Market+Hall+Budapest" target="_blank">📍市场</a></div>
+      <div class="tl-item"><span class="tl-time">15:00</span><span class="tl-body"><span class="tl-main">🕍 烟草街犹太教堂（€16）</span><span class="tl-transit">🚶 市场步行10分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Dohány+Street+Synagogue+Budapest" target="_blank">📍教堂</a></div>
+      <div class="tl-item"><span class="tl-time">16:30</span><span class="tl-body"><span class="tl-main">🚶 安德拉什大街 + 歌剧院外观</span><span class="tl-transit">🚶 犹太区步行8分钟到安德拉什大街</span></span></div>
+      <div class="tl-item"><span class="tl-time">18:00</span><span class="tl-body"><span class="tl-main">🌅 盖勒特山 Gellért-hegy 日落（免费）</span><span class="tl-transit">🚋 Tram 47/49 从 Astoria → Gellért tér（5分钟）→ 🚶 上山 10分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Gellért+Hill+Budapest" target="_blank">📍盖勒特山</a></div>
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ 晚餐：Mazel Tov（地中海菜+废墟酒吧风 €15-20）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Mazel+Tov+Budapest" target="_blank">📍餐厅</a></div>
+      <div class="tl-item"><span class="tl-time">21:30</span><span class="tl-body"><span class="tl-main">🍺 Szimpla Kert 废墟酒吧（啤酒 €2-3）</span><span class="tl-transit">🚶 Mazel Tov 步行5分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Szimpla+Kert+Budapest" target="_blank">📍酒吧</a></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="buda-d3-full">
+    <div class="tl-period">🌅 上午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">♨️ 塞切尼温泉（赶开门人少）</span><span class="tl-transit">🚇 M1 Deák tér → Széchenyi fürdő（6站 12分钟）</span></span></div>
+      <div class="tl-item"><span class="tl-time">11:00</span><span class="tl-body"><span class="tl-main">英雄广场 + Vajdahunyad 城堡</span></span></div>
+    </div>
+    <div class="tl-period">🌤️ 下午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">12:30</span><span class="tl-body"><span class="tl-main">🍽️ Mazel Tov 午餐（中午人少，阳光从天窗洒下来很美）</span></span></div>
+      <div class="tl-item"><span class="tl-time">14:00</span><span class="tl-body"><span class="tl-main">🕍 烟草街犹太教堂（€16）</span></span></div>
+      <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">安德拉什大街 + 歌剧院外观</span></span></div>
+      <div class="tl-item"><span class="tl-time">17:00</span><span class="tl-body"><span class="tl-main">🌅 盖勒特山日落</span></span></div>
+    </div>
+    <div class="tl-period">🌙 晚上</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍽️ Gettó Gulyás 晚餐</span></span></div>
+      <div class="tl-item"><span class="tl-time">21:00</span><span class="tl-body"><span class="tl-main">🍺 Szimpla Kert → Instant-Fogas（26个房间！）</span><span class="tl-transit">🚶 Szimpla → Instant-Fogas 步行6分钟</span></span></div>
+    </div>
+  </div>
+</section>
+
+</div></div><!-- /tab-budapest -->
+
+<!-- ═══════════════ TAB: VIENNA ═══════════════ -->
+<div class="tab-content" id="tab-vienna"><div class="container">
+
+<section class="wien">
+  <h2><span class="badge b-wien">Day 4</span> 9月27日 周日 · 前往维也纳 + 老城漫步 🎻</h2>
+
+  <div class="tl-period">🚂 上午</div>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">08:30</span><span class="tl-body"><span class="tl-main">退房</span><span class="tl-transit">🚇 M2 Deák tér → Keleti pályaudvar（4站，7分钟）</span></span></div>
+    <div class="tl-item"><span class="tl-time">09:40</span><span class="tl-body"><span class="tl-main">🚂 RJ 66 出发 → Wien Hbf（2h37m）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Budapest+Keleti+Railway+Station" target="_blank">📍Keleti站</a></div>
+    <div class="tl-item"><span class="tl-time">12:21</span><span class="tl-body"><span class="tl-main">抵达维也纳中央车站</span><span class="tl-transit">🚋 Tram D → Rathaus（6站，14分钟）→ 🚶 步行3分钟到酒店</span></span></div>
+    <div class="tl-item"><span class="tl-time">13:00</span><span class="tl-body"><span class="tl-main">🏨 入住 Hotel Josefshof am Rathaus</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Hotel+Josefshof+am+Rathaus+Wien" target="_blank">📍酒店</a></div>
+  </div>
+
+  <div class="tl-period">🌤️ 下午老城</div>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">14:00</span><span class="tl-body"><span class="tl-main">⛪ 圣斯蒂芬大教堂 + 登南塔（€6）</span><span class="tl-transit">🚶 酒店沿 Landesgerichtsstraße → 步行 15分钟或 🚋 Tram 2 市政厅→ Stephansplatz（5分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Stephansdom+Vienna" target="_blank">📍教堂</a></div>
+    <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">🏛️ 霍夫堡宫外广场 + 英雄广场</span><span class="tl-transit">🚶 大教堂步行6分钟（500m）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Hofburg+Vienna" target="_blank">📍霍夫堡</a></div>
+    <div class="tl-item"><span class="tl-time">16:30</span><span class="tl-body"><span class="tl-main">📚 国家图书馆 国家大厅（€10）</span><span class="tl-transit">🚶 霍夫堡步行3分钟（约瑟夫广场）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Austrian+National+Library+Vienna" target="_blank">📍图书馆</a></div>
+    <div class="tl-item"><span class="tl-time">18:00</span><span class="tl-body"><span class="tl-main">☕ Café Central（排队约20-30min）</span><span class="tl-transit">🚶 图书馆步行5分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Café+Central+Vienna" target="_blank">📍咖啡馆</a></div>
+  </div>
+  <div class="tip"><strong>🎵 9/27 是奥地利文化遗产日</strong>——很多历史建筑免费开放！查 <a href="https://tagdesdenkmals.at" target="_blank">tagdesdenkmals.at</a>。</div>
+</section>
+
+<section class="wien">
+  <h2><span class="badge b-wien">Day 5</span> 9月28日 周一 · 帝国维也纳 👑</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="wien-d5">🛌 轻松版</button>
+    <button data-pace="full" data-day="wien-d5">⚡ 充实版</button>
+  </div>
+
+  <div class="schedule-variant active" id="wien-d5-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">🏰 美泉宫 Schönbrunn（€22 Grand Tour）</span><span class="tl-transit">🚇 U2 Rathaus → Karlsplatz 换 U4 → Schönbrunn（6站，18分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Schönbrunn+Palace+Vienna" target="_blank">📍美泉宫</a></div>
+      <div class="tl-item"><span class="tl-time">11:30</span><span class="tl-body"><span class="tl-main">美泉宫花园 + 凯旋门 Gloriette（免费）</span></span></div>
+      <div class="tl-item"><span class="tl-time">12:30</span><span class="tl-body"><span class="tl-main">🍽️ 午餐：Naschmarkt 纳许市场</span><span class="tl-transit">🚇 U4 Schönbrunn → Kettenbrückengasse（4站，8分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Naschmarkt+Vienna" target="_blank">📍市场</a></div>
+      <div class="tl-item"><span class="tl-time">14:30</span><span class="tl-body"><span class="tl-main">🎨 美景宫上宫（€16.70）→ 《吻》真迹！</span><span class="tl-transit">🚶 Naschmarkt 步行10分钟或 🚋 Tram D 2站</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Belvedere+Palace+Vienna" target="_blank">📍美景宫</a></div>
+      <div class="tl-item"><span class="tl-time">16:30</span><span class="tl-body"><span class="tl-main">⛪ 卡尔教堂 + 金色大厅外观</span><span class="tl-transit">🚶 美景宫步行8分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Karlskirche+Vienna" target="_blank">📍卡尔教堂</a></div>
+      <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">🚋 Tram 1/2 绕环城大道（45min，€2.40）</span><span class="tl-transit">Tram D 从 Opernring 上车，经歌剧院→议会→市政厅→大学</span></span></div>
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍽️ Figlmüller 晚餐（比脸大的炸肉排 €15）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Figlmüller+Vienna" target="_blank">📍餐厅</a></div>
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🎻 金色大厅 / 国家歌剧院 音乐会（站票 €4-10）</span><span class="tl-transit">🚶 Figlmüller 步行6分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Musikverein+Vienna" target="_blank">📍金色大厅</a></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="wien-d5-full">
+    <div class="tl-period">🌅 上午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">🏰 美泉宫（赶开门）</span><span class="tl-transit">🚇 U2→U4，18分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">11:00</span><span class="tl-body"><span class="tl-main">美泉宫花园 + 凯旋门</span></span></div>
+    </div>
+    <div class="tl-period">🌤️ 下午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">12:30</span><span class="tl-body"><span class="tl-main">🍽️ Naschmarkt</span></span></div>
+      <div class="tl-item"><span class="tl-time">14:00</span><span class="tl-body"><span class="tl-main">🎨 美景宫上宫→《吻》</span></span></div>
+      <div class="tl-item"><span class="tl-time">16:00</span><span class="tl-body"><span class="tl-main">⛪ 卡尔教堂 + 金色大厅外观</span></span></div>
+      <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">🚋 Ringstrasse 电车</span></span></div>
+    </div>
+    <div class="tl-period">🌙 晚上</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍽️ Figlmüller</span></span></div>
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🎻 音乐会（站票 €4-10，当天下午排队）</span></span></div>
+    </div>
+  </div>
+</section>
+
+</div></div><!-- /tab-vienna -->
+
+<!-- ═══════════════ TAB: SALZBURG+LAKES ═══════════════ -->
+<div class="tab-content" id="tab-salzburg"><div class="container">
+
+<section class="salz">
+  <h2><span class="badge b-salz">Day 6</span> 9月29日 周二 · 维也纳半日 → 萨尔茨堡 🚂</h2>
+
+  <div class="tl-period">🌅 上午自由</div>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">☕ 维也纳最后早餐：Café Central 或 Demel</span><span class="tl-transit">🚶 酒店步行10-15分钟</span></span></div>
+    <div class="tl-item"><span class="tl-time">10:30</span><span class="tl-body"><span class="tl-main"><em>可选：</em>百水公寓（外观免费）或 艺术史博物馆（€21）或 普拉特摩天轮（€14）</span><span class="tl-transit">百水公寓：Tram 1 → Hetzgasse（9分钟）</span></span></div>
+  </div>
+
+  <div class="tl-period">🚂 下午出发</div>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">14:00</span><span class="tl-body"><span class="tl-main">回酒店取行李</span></span></div>
+    <div class="tl-item"><span class="tl-time">16:30</span><span class="tl-body"><span class="tl-main">前往 Wien Hbf</span><span class="tl-transit">🚋 Tram D Rathaus → Hauptbahnhof（6站，15分钟）</span></span></div>
+    <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">🚂 RJX 867 出发 → Salzburg Hbf（2h22m）</span></span></div>
+    <div class="tl-item"><span class="tl-time">19:52</span><span class="tl-body"><span class="tl-main">抵达萨尔茨堡</span><span class="tl-transit">🚶 车站步行5-7分钟 → master Mirabell</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Salzburg+Hauptbahnhof" target="_blank">📍车站</a></div>
+    <div class="tl-item"><span class="tl-time">20:15</span><span class="tl-body"><span class="tl-main">🏨 入住 master Mirabell</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=master+Mirabell+Salzburg" target="_blank">📍酒店</a></div>
+    <div class="tl-item"><span class="tl-time">20:45</span><span class="tl-body"><span class="tl-main">🍽️ Bärenwirt 晚餐（炸猪排 €14）</span><span class="tl-transit">🚶 酒店步行12分钟过河</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Bärenwirt+Salzburg" target="_blank">📍餐厅</a></div>
+  </div>
+</section>
+
+<section class="salz">
+  <h2><span class="badge b-salz">Day 7</span> 9月30日 周三 · 哈尔施塔特 + 戈绍湖 🏞️</h2>
+  <div class="warn"><strong>今天需要早起——但值得。</strong>哈尔施塔特 9:30 后旅游团涌入。戈绍湖的 Dachstein 冰川倒影此生难忘。</div>
+
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">06:30</span><span class="tl-body"><span class="tl-main">萨尔茨堡 Hbf 出发</span><span class="tl-transit">🚶 酒店步行5分钟到 Hbf。在 ÖBB 售票机买 Salzkammergut 日票 €24.90/人</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Salzburg+Hauptbahnhof" target="_blank">📍Hbf</a></div>
+    <div class="tl-item"><span class="tl-time">07:15</span><span class="tl-body"><span class="tl-main">🚌 Bus 150 → Bad Ischl（1h27m，车上补觉）</span><span class="tl-transit">站台：Hbf 外 Südtiroler Platz，Bus 150 站牌。日票出示即可</span></span></div>
+    <div class="tl-item"><span class="tl-time">08:45</span><span class="tl-body"><span class="tl-main">Bad Ischl → 换乘 Bus 541 → Hallstatt Lahn</span><span class="tl-transit">同站换乘，541 站台在 150 到达口对面。约25分钟</span></span></div>
+    <div class="tl-item"><span class="tl-time">09:30</span><span class="tl-body"><span class="tl-main">🌅 哈尔施塔特！明信片观景台</span><span class="tl-transit">🚶 码头步行10分钟上山到观景台</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Hallstatt+Viewpoint+Aussichtspunkt" target="_blank">📍观景台</a></div>
+    <div class="tl-item"><span class="tl-time">10:30</span><span class="tl-body"><span class="tl-main">🧂 盐矿 Salzwelten（€40 含缆车+矿道）</span><span class="tl-transit">🚶 观景台步行5分钟到缆车站</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Salzwelten+Hallstatt" target="_blank">📍盐矿</a></div>
+    <div class="tl-item"><span class="tl-time">13:00</span><span class="tl-body"><span class="tl-main">🍽️ Seehotel Grüner Baum 湖景午餐（人均€20）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Seehotel+Grüner+Baum+Hallstatt" target="_blank">📍餐厅</a></div>
+    <div class="tl-item"><span class="tl-time">14:30</span><span class="tl-body"><span class="tl-main">人骨教堂（€2）+ 小镇漫步</span></span></div>
+    <div class="tl-item"><span class="tl-time">15:00</span><span class="tl-body"><span class="tl-main">🚌 Bus 543 → Gosaumühle 换 Bus 542 → Gosau</span><span class="tl-transit">约40分钟，使用同一日票</span></span></div>
+    <div class="tl-item"><span class="tl-time">16:00</span><span class="tl-body"><span class="tl-main">🌲 Vorderer Gosausee 环湖 1h 徒步</span><span class="tl-sub">Dachstein 冰川倒影。10月初落叶松转金</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Vorderer+Gosausee+Gosau" target="_blank">📍戈绍湖</a></div>
+    <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">返程：Gosau → Bad Ischl → Salzburg</span><span class="tl-transit">Bus 542→541→150，全程约2h10m。注意末班车！</span></span></div>
+    <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ 回到萨尔茨堡，随便吃一口</span></span></div>
+  </div>
+  <div class="tip"><strong>湖区交通：日票 €24.90 无限坐 Bus 150/541/542/543。</strong>带够现金——Gosau 和 Hallstatt 小餐馆常不收卡。</div>
+</section>
+
+<section class="salz">
+  <h2><span class="badge b-salz">Day 8</span> 10月1日 周四 · 圣沃尔夫冈 + 沙夫山 ⛰️</h2>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">萨尔茨堡 Hbf → Bus 150 → St. Gilgen（50min）</span></span></div>
+    <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">🚢 沃尔夫冈湖游船 → St. Wolfgang（40min，€9.80）</span><span class="tl-transit">St. Gilgen 码头在公交站步行2分钟处</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Schiffstation+St+Wolfgang" target="_blank">📍码头</a></div>
+    <div class="tl-item"><span class="tl-time">09:40</span><span class="tl-body"><span class="tl-main">🚶 圣沃尔夫冈小镇漫步</span></span></div>
+    <div class="tl-item"><span class="tl-time">10:30</span><span class="tl-body"><span class="tl-main">🚂 沙夫山齿轮火车 Schafbergbahn（€47.50 往返）</span><span class="tl-transit">🚶 码头步行8分钟到齿轮火车站</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Schafbergbahn+St+Wolfgang" target="_blank">📍齿轮火车</a></div>
+    <div class="tl-item"><span class="tl-time">12:00</span><span class="tl-body"><span class="tl-main">🍽️ Schafbergalm 山顶餐厅</span></span></div>
+    <div class="tl-item"><span class="tl-time">13:30</span><span class="tl-body"><span class="tl-main">下山，朝圣教堂（Pacher Altar 1471年）</span></span></div>
+    <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">☕ 白马酒店湖景咖啡</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Im+Weissen+Rössl+St+Wolfgang" target="_blank">📍咖啡</a></div>
+    <div class="tl-item"><span class="tl-time">16:30</span><span class="tl-body"><span class="tl-main">🚢+🚌 返程（船→St. Gilgen→Bus 150→萨尔茨堡，约2h）</span></span></div>
+    <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">回到萨尔茨堡，老城晚餐</span></span></div>
+  </div>
+  <div class="warn">沙夫山齿轮火车 10 月中旬关停！<strong>8 月底前在 <a href="https://www.schafbergbahn.at" target="_blank">schafbergbahn.at</a> 预订</strong> 10:30上、13:30下班次。</div>
+</section>
+
+<section class="salz">
+  <h2><span class="badge b-salz">Day 9</span> 10月2日 周五 · 萨尔茨堡半日 → 布拉格 🚂</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="salz-d9">🛌 轻松版</button>
+    <button data-pace="full" data-day="salz-d9">⚡ 充实版（爬要塞）</button>
+  </div>
+
+  <div class="schedule-variant active" id="salz-d9-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">07:00</span><span class="tl-body"><span class="tl-main">退房，寄存行李</span><span class="tl-transit">master Mirabell 退房，行李暂存前台</span></span></div>
+      <div class="tl-item"><span class="tl-time">07:30</span><span class="tl-body"><span class="tl-main">🌸 米拉贝尔宫花园（免费）</span><span class="tl-transit">🚶 酒店步行2分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Mirabell+Gardens+Salzburg" target="_blank">📍花园</a></div>
+      <div class="tl-item"><span class="tl-time">08:15</span><span class="tl-body"><span class="tl-main">🛍️ 粮食胡同 → 莫扎特出生地（€12）</span><span class="tl-transit">🚶 过 Staatsbrücke 桥 → 步行8分钟到 Getreidegasse</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Mozarts+Geburtshaus+Salzburg" target="_blank">📍莫扎特</a></div>
+      <div class="tl-item"><span class="tl-time">09:30</span><span class="tl-body"><span class="tl-main">⛪ 萨尔茨堡大教堂（免费）</span><span class="tl-transit">🚶 粮食胡同尽头步行3分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">10:00</span><span class="tl-body"><span class="tl-main">回酒店取行李 → Hbf</span><span class="tl-transit">🚶 步行7分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">10:15</span><span class="tl-body"><span class="tl-main">🚂 出发 → Linz 换乘 → Praha（5h25m）</span></span></div>
+      <div class="tl-item"><span class="tl-time">14:10</span><span class="tl-body"><span class="tl-main">🏙️ 抵达布拉格！（见"布拉格"标签页）</span><span class="tl-transit">🚋 Tram 22 → Malostranské náměstí（5站 8分钟）→ 🚶 步行3分钟到酒店</span></span></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="salz-d9-full">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">06:30</span><span class="tl-body"><span class="tl-main">退房，寄存行李</span></span></div>
+      <div class="tl-item"><span class="tl-time">07:00</span><span class="tl-body"><span class="tl-main">🌸 米拉贝尔花园</span></span></div>
+      <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">🛍️ 粮食胡同 → 莫扎特出生地</span></span></div>
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">⛪ 大教堂</span></span></div>
+      <div class="tl-item"><span class="tl-time">09:30</span><span class="tl-body"><span class="tl-main">🏰 霍恩萨尔茨堡要塞（€16.60 含缆车，360°全景）</span><span class="tl-transit">🚡 大教堂旁缆车站 FestungsBahn，3分钟上山</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Festung+Hohensalzburg+Salzburg" target="_blank">📍要塞</a></div>
+      <div class="tl-item"><span class="tl-time">11:30</span><span class="tl-body"><span class="tl-main">取行李</span></span></div>
+      <div class="tl-item"><span class="tl-time">12:08</span><span class="tl-body"><span class="tl-main">🚂 午后班次 → 18:10 到布拉格</span></span></div>
+    </div>
+  </div>
+</section>
+
+</div></div><!-- /tab-salzburg -->
+
+<!-- ═══════════════ TAB: PRAGUE ═══════════════ -->
+<div class="tab-content" id="tab-prague"><div class="container">
+
+<section class="praha">
+  <h2><span class="badge b-praha">Day 9</span> 10月2日 周五 · 抵达布拉格 🏙️</h2>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">14:10</span><span class="tl-body"><span class="tl-main">抵达 Praha hlavní nádraží</span><span class="tl-transit">🚋 Tram 22 → Malostranské náměstí（5站 8分钟）→ 🚶 步行3分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Praha+hlavní+nádraží" target="_blank">📍车站</a></div>
+    <div class="tl-item"><span class="tl-time">14:45</span><span class="tl-body"><span class="tl-main">🏨 入住 Old Royal Post Boutique Hotel</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Old+Royal+Post+Boutique+Hotel+Prague" target="_blank">📍酒店</a></div>
+    <div class="tl-item"><span class="tl-time">16:00</span><span class="tl-body"><span class="tl-main">🕰️ 老城广场 + 天文钟</span><span class="tl-transit">🚶 查理大桥步行8分钟到老城广场</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Old+Town+Square+Prague" target="_blank">📍广场</a></div>
+    <div class="tl-item"><span class="tl-time">17:00</span><span class="tl-body"><span class="tl-main">🌉 查理大桥黄昏漫步</span><span class="tl-transit">🚶 老城广场步行5分钟到桥头</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Charles+Bridge+Prague" target="_blank">📍大桥</a></div>
+    <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍺 莱特纳公园 Letná Park 啤酒花园日落</span><span class="tl-transit">🚶 查理大桥→过河→上山 20分钟，或 🚋 Tram 17 → Letenské náměstí（5分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Letná+Park+Prague" target="_blank">📍Letná</a></div>
+    <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ Lokál Dlouhááá（桶装 Pilsner Urquell + 炖牛肉 €12）</span><span class="tl-transit">🚋 从 Letná 乘 Tram 17 → Dlouhá třída（6分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Lokál+Dlouhááá+Prague" target="_blank">📍餐厅</a></div>
+  </div>
+</section>
+
+<section class="praha">
+  <h2><span class="badge b-praha">Day 10</span> 10月3日 周六 · 老城 + 犹太区 🕍</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="praha-d10">🛌 轻松版</button>
+    <button data-pace="full" data-day="praha-d10">⚡ 充实版（含日出）</button>
+  </div>
+
+  <div class="schedule-variant active" id="praha-d10-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">老城广场 → 天文钟登塔（250 CZK≈€13）</span><span class="tl-transit">🚶 查理大桥步行8分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Astronomical+Clock+Prague" target="_blank">📍天文钟</a></div>
+      <div class="tl-item"><span class="tl-time">10:00</span><span class="tl-body"><span class="tl-main">⛪ 泰恩教堂（免费）</span><span class="tl-transit">🚶 广场对面，步行1分钟</span></span></div>
+      <div class="tl-item"><span class="tl-time">10:30</span><span class="tl-body"><span class="tl-main">🕍 犹太区 Josefov（联票 500 CZK≈€21）→ 西班牙犹太教堂 → 老犹太墓地</span><span class="tl-transit">🚶 泰恩教堂步行5分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Spanish+Synagogue+Prague" target="_blank">📍西班牙会堂</a></div>
+      <div class="tl-item"><span class="tl-time">13:00</span><span class="tl-body"><span class="tl-main">🍽️ Mlejnice（传统捷克菜 €12）</span></span></div>
+      <div class="tl-item"><span class="tl-time">15:00</span><span class="tl-body"><span class="tl-main">查理大桥→康帕岛→列侬墙→撒尿雕塑</span><span class="tl-transit">🚶 全程步行，路线自然衔接</span></span></div>
+      <div class="tl-item"><span class="tl-time">17:30</span><span class="tl-body"><span class="tl-main">🚡 佩特任缆车（60 CZK）上山 → 瞭望塔（220 CZK）</span><span class="tl-transit">🚶 康帕岛步行到 Újezd 缆车站 10分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Petřín+Tower+Prague" target="_blank">📍瞭望塔</a></div>
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ U Modré Kachničky 蓝鸭（需预约 €25-30）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=U+Modré+Kachničky+Prague" target="_blank">📍餐厅</a></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="praha-d10-full">
+    <div class="tl-period">🌅 清晨</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">06:30</span><span class="tl-body"><span class="tl-main">🌅 查理大桥日出！</span><span class="tl-transit">🚶 酒店出门右转 5分钟到桥头</span></span></div>
+    </div>
+    <div class="tl-period">🌅 上午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">天文钟登塔 → 泰恩教堂 → 犹太区</span></span></div>
+    </div>
+    <div class="tl-period">🌤️ 下午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">13:00</span><span class="tl-body"><span class="tl-main">🍽️ Lokál Dlouhááá</span></span></div>
+      <div class="tl-item"><span class="tl-time">15:00</span><span class="tl-body"><span class="tl-main">查理大桥→康帕岛→列侬墙→佩特任山</span></span></div>
+    </div>
+    <div class="tl-period">🌙 晚上</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ U Modré Kachničky</span></span></div>
+    </div>
+  </div>
+</section>
+
+<section class="praha">
+  <h2><span class="badge b-praha">Day 11</span> 10月4日 周日 · 城堡 + 小城区 🏛️</h2>
+
+  <div class="pace-toggle">
+    <button class="active" data-pace="relaxed" data-day="praha-d11">🛌 轻松版</button>
+    <button data-pace="full" data-day="praha-d11">⚡ 充实版</button>
+  </div>
+
+  <div class="schedule-variant active" id="praha-d11-relaxed">
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">09:00</span><span class="tl-body"><span class="tl-main">🏰 布拉格城堡 Circuit B（250 CZK≈€11）→ 圣维特大教堂（慕夏彩绘玻璃✨）→ 旧皇宫 → 黄金巷（卡夫卡22号）</span><span class="tl-transit">🚶 酒店步行15分钟上坡（或 🚋 Tram 22 → Pražský hrad 2站 3分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Prague+Castle" target="_blank">📍城堡</a></div>
+      <div class="tl-item"><span class="tl-time">12:00</span><span class="tl-body"><span class="tl-main">城堡花园 → 新城堡阶梯下山</span></span></div>
+      <div class="tl-item"><span class="tl-time">12:30</span><span class="tl-body"><span class="tl-main">🚶 小城区 → 华伦斯坦花园（孔雀🦚，免费）→ 圣尼古拉教堂（€5）</span><span class="tl-transit">🚶 城堡阶梯下来即在 Malá Strana，步行3-5分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Wallenstein+Garden+Prague" target="_blank">📍花园</a></div>
+      <div class="tl-item"><span class="tl-time">13:30</span><span class="tl-body"><span class="tl-main">🍺 斯特拉霍夫修道院啤酒厂午餐（烤猪肘 €15）</span><span class="tl-transit">🚋 Tram 22 → Pohořelec（3站 5分钟）→ 🚶 步行3分钟</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Strahov+Monastery+Brewery+Prague" target="_blank">📍修道院</a></div>
+      <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">🕺 跳舞的房子（外观免费，顶楼酒吧 €5-8）</span><span class="tl-transit">🚋 Tram 22 → Národní třída（7站 12分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Dancing+House+Prague" target="_blank">📍地图</a></div>
+      <div class="tl-item"><span class="tl-time">17:00</span><span class="tl-body"><span class="tl-main">🏯 高堡 Vyšehrad → 城墙边日落（比城堡山安静一万倍）</span><span class="tl-transit">🚇 Metro C → Vyšehrad（跳舞的房子旁 Karlovo náměstí 站 2站 3分钟）</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Vyšehrad+Prague" target="_blank">📍高堡</a></div>
+      <div class="tl-item"><span class="tl-time">20:00</span><span class="tl-body"><span class="tl-main">🍽️ Čestr（牛肉专门店 €20-25）或 Lokál 再见啤酒</span></span></div>
+    </div>
+  </div>
+
+  <div class="schedule-variant" id="praha-d11-full">
+    <div class="tl-period">🌅 上午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">08:00</span><span class="tl-body"><span class="tl-main">🏰 城堡 Circuit B（赶开门）→ 圣维特→旧皇宫→黄金巷</span></span></div>
+    </div>
+    <div class="tl-period">🌤️ 下午</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">12:00</span><span class="tl-body"><span class="tl-main">小城区→华伦斯坦花园→圣尼古拉教堂</span></span></div>
+      <div class="tl-item"><span class="tl-time">13:30</span><span class="tl-body"><span class="tl-main">🍺 斯特拉霍夫修道院午餐</span></span></div>
+      <div class="tl-item"><span class="tl-time">15:30</span><span class="tl-body"><span class="tl-main">跳舞的房子→高堡日落</span></span></div>
+    </div>
+    <div class="tl-period">🌙 晚上</div>
+    <div class="timeline">
+      <div class="tl-item"><span class="tl-time">19:00</span><span class="tl-body"><span class="tl-main">🍽️ Čestr 或 Lokál</span></span></div>
+      <div class="tl-item"><span class="tl-time">21:00</span><span class="tl-body"><span class="tl-main">🌉 最后一夜：查理大桥夜景（灯光下的城堡山比白天更魔幻）</span></span></div>
+    </div>
+  </div>
+
+  <h4>📸 布拉格摄影</h4>
+  <div class="photo-row">
+    <div class="pt"><div class="t">日出 6:45</div><div class="s">查理大桥</div><div class="l">24-70 · 城堡晨雾</div></div>
+    <div class="pt"><div class="t">上午 9:00</div><div class="s">城堡城墙</div><div class="l">70-200 · 红屋顶海</div></div>
+    <div class="pt"><div class="t">日落 18:15</div><div class="s">高堡城墙</div><div class="l">24-70 · 金色全景</div></div>
+  </div>
+</section>
+
+<section class="praha">
+  <h2><span class="badge b-praha">Day 12</span> 10月5日 周一 · 离境 ✈️</h2>
+  <div class="timeline">
+    <div class="tl-item"><span class="tl-time">07:00</span><span class="tl-body"><span class="tl-main">退房</span></span></div>
+    <div class="tl-item"><span class="tl-time">07:30</span><span class="tl-body"><span class="tl-main">前往机场</span><span class="tl-transit">🚇 Metro A Malostranská → Nádraží Veleslavín（6站 10分钟）→ 🚌 Bus 119 → 机场（15分钟），总45分钟，40 CZK。或 Bolt 30分钟 €18-22</span></span><a class="tl-map" href="https://www.google.com/maps/search/?api=1&query=Václav+Havel+Airport+Prague" target="_blank">📍机场</a></div>
+    <div class="tl-item"><span class="tl-time">08:30</span><span class="tl-body"><span class="tl-main">抵达机场 PRG，办理登机</span></span></div>
+    <div class="tl-item"><span class="tl-time">11:00</span><span class="tl-body"><span class="tl-main">🛫 航班起飞！布拉格 → 上海</span></span></div>
+  </div>
+</section>
+
+</div></div><!-- /tab-prague -->
+
+<!-- ═══════════════ TAB: BUDGET ═══════════════ -->
+<div class="tab-content" id="tab-budget"><div class="container">
+
+<section>
+  <h2>💰 四人出行预算总控</h2>
+  <p style="color:var(--text-muted);font-size:.9em">🖊️ 黄色格子可直接点击修改数字，总计自动重算。修改完点击页面空白处即可。</p>
+
+  <h3>✈️ 国际交通（人均）</h3>
+  <div class="tw"><table class="budget-table">
+    <thead><tr><th>项目</th><th>人均 ¥</th><th>4人合计 ¥</th></tr></thead>
+    <tbody>
+      <tr><td>宁波 → 布达佩斯 机票</td><td class="num" contenteditable="true">6168</td><td class="num" id="flight1x4">24672</td></tr>
+      <tr><td>布拉格 → 上海 机票</td><td class="num" contenteditable="true">6706</td><td class="num" id="flight2x4">26824</td></tr>
+      <tr class="subtotal-row"><td><strong>国际交通小计</strong></td><td class="num"><strong id="flight-pp">12874</strong></td><td class="num"><strong id="flight-total">51496</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>🚂 城际 + 城内交通（人均）</h3>
+  <div class="tw"><table class="budget-table">
+    <thead><tr><th>项目</th><th>人均 ¥</th><th>4人合计 ¥</th></tr></thead>
+    <tbody>
+      <tr><td>布达佩斯 → 维也纳 火车</td><td class="num" contenteditable="true">250</td><td class="num" id="train1x4">1000</td></tr>
+      <tr><td>维也纳 → 萨尔茨堡 火车</td><td class="num" contenteditable="true">250</td><td class="num" id="train2x4">1000</td></tr>
+      <tr><td>萨尔茨堡 → 布拉格 火车</td><td class="num" contenteditable="true">500</td><td class="num" id="train3x4">2000</td></tr>
+      <tr><td>湖区公交日票 ×2天</td><td class="num" contenteditable="true">150</td><td class="num" id="lakex4">600</td></tr>
+      <tr><td>布达佩斯 72h 通票</td><td class="num" contenteditable="true">0</td><td class="num" id="bpx4">0</td></tr>
+      <tr><td>维也纳 48h 通票</td><td class="num" contenteditable="true">0</td><td class="num" id="viex4">0</td></tr>
+      <tr><td>布拉格 72h 通票</td><td class="num" contenteditable="true">0</td><td class="num" id="prgx4">0</td></tr>
+      <tr class="subtotal-row"><td><strong>交通小计</strong></td><td class="num"><strong id="trans-pp">1150</strong></td><td class="num"><strong id="trans-total">4600</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>🏨 住宿（总价，已预订）</h3>
+  <div class="tw"><table class="budget-table">
+    <thead><tr><th>酒店</th><th>晚数</th><th>房型</th><th>总价 ¥</th><th>人均 ¥</th></tr></thead>
+    <tbody>
+      <tr><td>Prestige Hotel Budapest</td><td style="text-align:center">3</td><td style="text-align:center">2间房</td><td class="num">9316</td><td class="num" id="acc1pp">2329</td></tr>
+      <tr><td>Hotel Josefshof am Rathaus</td><td style="text-align:center">2</td><td style="text-align:center">2间房</td><td class="num">5755</td><td class="num" id="acc2pp">1439</td></tr>
+      <tr><td>master Mirabell</td><td style="text-align:center">4</td><td style="text-align:center">两卧公寓</td><td class="num">11031</td><td class="num" id="acc3pp">2758</td></tr>
+      <tr><td>Old Royal Post Boutique Hotel</td><td style="text-align:center">3</td><td style="text-align:center">两卧公寓</td><td class="num">5458</td><td class="num" id="acc4pp">1365</td></tr>
+      <tr class="subtotal-row"><td colspan="2"><strong>住宿小计</strong></td><td colspan="2" style="text-align:center"><strong id="acc-total">31560</strong></td><td style="text-align:center"><strong id="acc-pp">7890</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>🍽️ 每日开销（人均）</h3>
+  <div class="tw"><table class="budget-table">
+    <thead><tr><th>类别</th><th>人均 ¥</th><th>4人合计 ¥</th></tr></thead>
+    <tbody>
+      <tr><td>餐饮（12天）</td><td class="num" contenteditable="true">4000</td><td class="num" id="foodx4">16000</td></tr>
+      <tr><td>景点门票</td><td class="num" contenteditable="true">1000</td><td class="num" id="sightx4">4000</td></tr>
+      <tr><td>纪念品 / 其他</td><td class="num" contenteditable="true">150</td><td class="num" id="souvx4">600</td></tr>
+      <tr class="subtotal-row"><td><strong>每日开销小计</strong></td><td class="num"><strong id="daily-pp">5150</strong></td><td class="num"><strong id="daily-total">20600</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <hr>
+
+  <h3>📊 汇总</h3>
+  <div class="tw"><table class="budget-table">
+    <thead><tr><th>类目</th><th>人均 ¥</th><th>4人合计 ¥</th></tr></thead>
+    <tbody>
+      <tr><td>国际交通</td><td class="num" id="sum-flight-pp">—</td><td class="num" id="sum-flight">—</td></tr>
+      <tr><td>城际+城内交通</td><td class="num" id="sum-trans-pp">—</td><td class="num" id="sum-trans">—</td></tr>
+      <tr><td>住宿</td><td class="num" id="sum-acc-pp">—</td><td class="num" id="sum-acc">—</td></tr>
+      <tr><td>每日开销</td><td class="num" id="sum-daily-pp">—</td><td class="num" id="sum-daily">—</td></tr>
+      <tr class="grand-row"><td><strong>💰 总计</strong></td><td class="num"><strong id="grand-pp">—</strong></td><td class="num"><strong id="grand-total">—</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip" style="font-size:.95em">
+    <strong>📌 说明：</strong>① 住宿和机票费用基于你们已预订的实际价格，不再改动。<br>
+    ② 城际火车价格以 ÖBB Sparschiene 早鸟票估算（提前6-8周买）。湖区日票为 ÖBB Salzkammergut 日票。<br>
+    ③ 城市通票（布达佩斯72h/维也纳48h/布拉格72h）尚未填入，人均各约 €12-14（≈¥100），可自行填入上方交通表格。
+  </div>
+
+</section>
+</div></div><!-- /tab-budget -->
+
+<!-- ═══════════════ TAB: TIPS ═══════════════ -->
+<div class="tab-content" id="tab-tips"><div class="container">
+
+<section>
+  <h2>🌤️ 天气 & 季节</h2>
+  <p>9月底到10月初是中欧<strong>最舒服的旅行窗口</strong>——夏季人潮退去，秋季色彩刚开始铺开，白天温暖、晚上凉爽。</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>城市</th><th>9月下旬</th><th>10月上旬</th><th>降雨</th><th>日出/日落</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 布达佩斯</td><td>12–22°C</td><td>8–18°C</td><td>偶有阵雨，月均6-8天</td><td>06:30 / 18:35</td></tr>
+      <tr><td>🇦🇹 维也纳</td><td>11–20°C</td><td>7–17°C</td><td>偏干，月均5-7天</td><td>06:45 / 18:40</td></tr>
+      <tr><td>🏔️ 萨尔茨堡湖区</td><td>8–18°C</td><td>5–16°C</td><td>山区多变，午后阵雨常见</td><td>07:00 / 18:45</td></tr>
+      <tr><td>🇨🇿 布拉格</td><td>10–19°C</td><td>7–16°C</td><td>偏干，月均5-6天</td><td>07:00 / 18:35</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="warn"><strong>湖区天气变化极快：</strong>早上晴空万里，中午可能飘来一片云就是10分钟的雨。所以戈尔茨坦湖区的两天一定要带防水外套——不是以防万一，是大概率会遇到。</div>
+</section>
+
+<section>
+  <h2>👕 着装建议</h2>
+
+  <h3>核心原则：洋葱式叠穿</h3>
+  <p>中欧秋天一天之内温差可达10-15°C。早上出门穿三件，中午脱到一件，傍晚再加回来。</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>层</th><th>衣物</th><th>什么时候穿</th></tr></thead>
+    <tbody>
+      <tr><td><strong>内层</strong></td><td>短袖T恤 / 薄长袖</td><td>全天，中午单穿</td></tr>
+      <tr><td><strong>中层</strong></td><td>薄毛衣 / 抓绒 / 卫衣</td><td>早晚 + 湖区全天</td></tr>
+      <tr><td><strong>外层</strong></td><td><strong>防水冲锋衣 / 轻薄羽绒服</strong></td><td>湖区必备防水层；城市早晚保暖</td></tr>
+      <tr><td><strong>下装</strong></td><td>牛仔裤 / 休闲裤 / 徒步裤</td><td>湖区两天建议徒步裤</td></tr>
+      <tr><td><strong>鞋子</strong></td><td><strong>徒步鞋 / 舒适运动鞋</strong></td><td>戈绍湖徒步 + 布拉格石板路，帆布鞋会后悔</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>🎒 四人出行行李分配建议：</strong>每家带1个登机箱+1个托运箱，再共用1个折叠行李袋（返程装伴手礼）。湖区那两天背包比行李箱实用——从萨尔茨堡去哈尔施塔特全是公交+步行，拖着箱子没法走。</div>
+</section>
+
+<section>
+  <h2>🤝 人文风俗 & 礼仪</h2>
+
+  <h3>🇭🇺 匈牙利</h3>
+  <div class="tw"><table>
+    <thead><tr><th>场景</th><th>怎么做</th><th>别做</th></tr></thead>
+    <tbody>
+      <tr><td><strong>打招呼</strong></td><td>握手，眼神接触。Jó napot（你好）</td><td>拥抱或贴面——匈牙利人不习惯</td></tr>
+      <tr><td><strong>干杯</strong></td><td>说 Egészségedre（诶给赛给得赖）</td><td><strong>❌ 绝对不要碰杯！</strong>1848年奥地利人处决匈牙利将军后举杯庆祝，匈牙利人从此不碰啤酒杯。拍桌子或举杯点头即可</td></tr>
+      <tr><td><strong>温泉礼仪</strong></td><td>先淋浴再入池，泳衣必须穿</td><td>毛巾浸到水里；大声喧哗</td></tr>
+      <tr><td><strong>餐厅</strong></td><td>结账时告诉服务员总金额（含小费）</td><td>把钱留在桌上走人</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>🇦🇹 奥地利</h3>
+  <div class="tw"><table>
+    <thead><tr><th>场景</th><th>怎么做</th><th>别做</th></tr></thead>
+    <tbody>
+      <tr><td><strong>咖啡馆</strong></td><td>坐下慢慢来，服务员不会催。一杯 Melange 坐两小时很正常</td><td>赶时间、催单、要WiFi密码急着走——咖啡馆是文化不是快餐</td></tr>
+      <tr><td><strong>音乐会</strong></td><td>提前15分钟入场，正装或整洁便装</td><td>穿短裤拖鞋；演出中拍照（会被瞪）</td></tr>
+      <tr><td><strong>公共交通</strong></td><td>安静、不打手机、给老人让座</td><td>大声聊天或外放——奥地利人极度讨厌噪音</td></tr>
+      <tr><td><strong>打招呼</strong></td><td>Grüß Gott（格吕斯高特，正式）/ Servus（随和）</td><td>德国北部式 Guten Tag 在奥地利听起来很陌生</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>🇨🇿 捷克</h3>
+  <div class="tw"><table>
+    <thead><tr><th>场景</th><th>怎么做</th><th>别做</th></tr></thead>
+    <tbody>
+      <tr><td><strong>啤酒</strong></td><td>捷克人均年喝啤酒世界第一。碰杯时说 Na zdraví（纳兹德拉维）</td><td>倒酒时交叉手臂（不吉利）；喝半杯就走（不尊重酿酒人）</td></tr>
+      <tr><td><strong>进入教堂</strong></td><td>安静，可以拍照但不开闪光。男士脱帽</td><td>穿短裙/短裤进入（有些教堂会拦）</td></tr>
+      <tr><td><strong>查票</strong></td><td>随时准备好票！查票员便衣，抓到罚款当场收现金</td><td>以为没人查就逃票——布拉格查票密度全欧前三</td></tr>
+      <tr><td><strong>打招呼</strong></td><td>Dobrý den（多布里登，你好）/ Děkuji（节苦一，谢谢）</td><td>用俄语打招呼——捷克人极度反感</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>💰 消费 & 小费</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>国家</th><th>小费习惯</th><th>刷卡</th><th>砍价</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 匈牙利</td><td><strong>10%</strong>。结账时告诉服务员总金额（如账单€38，说"€42"），不要留现金在桌上</td><td>市区普遍接受，小店/市场需现金</td><td>市场可礼貌砍价5-10%，餐厅不行</td></tr>
+      <tr><td>🇦🇹 奥地利</td><td><strong>5-10%</strong>。告诉服务员你要付的总额，或凑整（€18.50→€20）</td><td>接受度最高，但传统咖啡馆（如 Café Central）可能有最低刷卡额</td><td>基本不砍价</td></tr>
+      <tr><td>🇨🇿 捷克</td><td><strong>5-10%</strong>。和服务员说你要付的总数，他们直接在你面前找零</td><td>广泛接受，老城小店可能需要现金</td><td>不砍价</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="warn"><strong>Euronet ATM 是三国的共同天敌：</strong>蓝色/黄色的 Euronet ATM 遍布旅游区，汇率比银行差 15-20%，还会诱导你取超大金额（"建议取 €500"）。<strong>只用银行ATM：</strong>匈牙利 OTP/K&H · 奥地利 Erste/Raiffeisen · 捷克 ČSOB/Komerční banka。</div>
+</section>
+
+<section>
+  <h2>🔒 安全 & 防坑</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>坑</th><th>出现地</th><th>怎么办</th></tr></thead>
+    <tbody>
+      <tr><td><strong>换汇陷阱</strong></td><td>布达佩斯 Keleti 站、布拉格老城</td><td>写着"0% Commission"的换汇点反而利率最差。ATM取现最优。Euronet ATM（蓝黄色）汇率比银行差15-20%，只用银行ATM（匈牙利OTP · 奥地利Erste · 捷克ČSOB）</td></tr>
+      <tr><td><strong>扒手</strong></td><td>布拉格查理大桥、布达佩斯 Tram 2</td><td>背包背前面，手机不要放后裤袋。四人一起走基本不会被盯上</td></tr>
+      <tr><td><strong>酒店行李安全</strong></td><td>所有酒店房间</td><td>出门时贵重物品（护照、现金、相机）锁进行李箱或用酒店保险箱。大部分中欧酒店前台可免费寄存贵重物品——退房日尤其要用</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>💡 四人出行的安全优势：</strong>四个人一起走本身就有天然安全感。扒手通常盯独行或两人游客，四人成群他们直接跳过。只需记得出门前行李箱上锁——酒店清洁工会进出房间，不是怀疑人品，是给自己一个安心。</div>
+</section>
+
+<section>
+  <h2>🗣️ 实用短语速查</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>中文</th><th>🇭🇺 匈牙利语</th><th>🇦🇹 德语（奥地利）</th><th>🇨🇿 捷克语</th></tr></thead>
+    <tbody>
+      <tr><td>你好</td><td>Jó napot（哟纳波特）</td><td>Grüß Gott / Servus</td><td>Dobrý den（多布里登）</td></tr>
+      <tr><td>谢谢</td><td>Köszönöm（科瑟讷姆）</td><td>Danke（当可）</td><td>Děkuji（节苦一）</td></tr>
+      <tr><td>再见</td><td>Viszlát（维斯拉特）</td><td>Auf Wiedersehen / Servus</td><td>Na shledanou（纳斯赫莱达诺）</td></tr>
+      <tr><td>干杯</td><td>Egészségedre（诶给赛给得赖）</td><td>Prost（普洛斯特）</td><td>Na zdraví（纳兹德拉维）</td></tr>
+      <tr><td>买单</td><td>Fizetnék（菲则特内克）</td><td>Zahlen bitte（擦伦比特）</td><td>Zaplatím（扎普拉丁）</td></tr>
+      <tr><td>啤酒</td><td>Sör（舍尔）</td><td>Bier（比尔）</td><td>Pivo（皮沃）</td></tr>
+      <tr><td>对不起</td><td>Bocsánat（博恰纳特）</td><td>Entschuldigung</td><td>Promiňte（普罗明特）</td></tr>
+      <tr><td>一个/两个</td><td>Egy / Kettő</td><td>Eins / Zwei</td><td>Jedno / Dvě</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>📸 摄影建议</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>场景</th><th>推荐焦段</th><th>技巧</th></tr></thead>
+    <tbody>
+      <tr><td>渔人堡/查理大桥日出</td><td>24-70mm f/2.8</td><td>三脚架或护栏做支撑，ISO 400-800</td></tr>
+      <tr><td>多瑙河夜景（国会大厦）</td><td>24-70mm + 三脚架</td><td>f/8-11 出星芒，ISO 100，曝光2-4秒。对岸 Batthyány tér 是最佳机位</td></tr>
+      <tr><td>哈尔施塔特经典视角</td><td>24-70mm</td><td>上午顺光，CPL 偏振镜压水面反光</td></tr>
+      <tr><td>戈绍湖冰川倒影</td><td>16-35mm 广角</td><td>无风时湖面如镜，低角度拍让倒影占画面2/3</td></tr>
+      <tr><td>布拉格红屋顶</td><td>70-200mm</td><td>从城堡城墙俯拍，长焦压缩层层屋顶</td></tr>
+      <tr><td>咖啡馆/室内</td><td>35mm f/1.4</td><td>大光圈拍氛围，自然光足矣</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>📱 手机党也能拍好：</strong>所有上述场景手机都能胜任。哈尔施塔特用全景模式竖拍可以把山+湖+教堂+小镇一镜到底。多瑙河夜景用人像模式拍桥和倒影，背景虚化比相机还自然。</div>
+</section>
+
+<section>
+  <h2>🚻 厕所 & 实用设施</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>国家</th><th>公共厕所</th><th>费用</th><th>技巧</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 匈牙利</td><td>地铁站、商场</td><td>€0.5-1（200-400 HUF）</td><td>星巴克/McCafé 消费即免费用厕所。塞切尼温泉内的厕所免费</td></tr>
+      <tr><td>🇦🇹 奥地利</td><td>火车站、商场、加油站</td><td>€0.5-1</td><td>美泉宫、美景宫博物馆内厕所免费。火车站厕所投币闸机比较烦</td></tr>
+      <tr><td>🇨🇿 捷克</td><td>地铁站、商场 Palladium</td><td>10-20 CZK（€0.4-0.8）</td><td>布拉格城堡买了票进去就有免费厕所。老城 Palladium 商场二楼免费又干净</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>备用硬币：</strong>三国公共厕所基本都收费且需投币。随身带几个 €0.50/€1 硬币或当地零钱，关键时刻不用满街找换零。</div>
+</section>
+
+<section>
+  <h2>📱 网络 & 通讯</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>方案</th><th>费用</th><th>怎么买</th></tr></thead>
+    <tbody>
+      <tr><td><strong>国内运营商漫游包</strong></td><td>约 ¥25-40/天</td><td>移动/联通/电信 App 搜"欧洲多国流量包"，出发前开通。落地自动激活，不用换卡，最省心</td></tr>
+      <tr><td><strong>提前网购欧洲电话卡</strong></td><td>€10-25（10-50GB，有效期7-30天）</td><td>淘宝/京东搜"欧洲多国电话卡"，选覆盖奥匈捷三国的。出发前寄到家，落地插卡即用。<strong>注意看清是否包含三国——有些卡写"欧洲"但只含西欧</strong></td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>推荐：</strong>漫游包适合不想折腾的人，价格贵一点但零操作。网购电话卡性价比最高——四个人买一张 20GB 大流量卡开热点给其他人，或者每人一张 5GB 各用各的（约 ¥30-50/人），12天导航+发朋友圈完全够。</div>
+</section>
+
+<section>
+  <h2>🧳 出行必备清单</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>类别</th><th>物品</th><th>原因</th></tr></thead>
+    <tbody>
+      <tr><td>📄 证件</td><td>护照 + 申根签证 + 复印件</td><td>随身携带。复印件放行李箱备份</td></tr>
+      <tr><td>📄 证件</td><td>酒店预订确认单 + 火车票电子版</td><td>打印一份或存手机离线</td></tr>
+      <tr><td>🔌 电子</td><td>欧标转换插头 Type C/E</td><td>三国通用。4个人至少带2个</td></tr>
+      <tr><td>🔌 电子</td><td>多口 USB 充电器</td><td>4个人设备多，一个多口充晚上能同时充4台手机</td></tr>
+      <tr><td>🔌 电子</td><td>充电宝（10000mAh+）</td><td>湖区两天导航+拍照，没充电宝下午就关机</td></tr>
+      <tr><td>💊 药品</td><td>感冒药、止泻药、创可贴、晕车药</td><td>湖区公交弯道多，容易晕车的带晕车药</td></tr>
+      <tr><td>🧴 日用品</td><td>拖鞋</td><td>布达佩斯温泉 + 酒店一次性拖鞋不好用</td></tr>
+      <tr><td>🧴 日用品</td><td>防晒霜</td><td>秋天紫外线不弱，湖边反射更厉害</td></tr>
+      <tr><td>🧴 日用品</td><td>便携洗衣袋</td><td>找公共洗衣房用，12天行程中间洗一次衣服正好</td></tr>
+      <tr><td>✈️ 飞行</td><td>记忆棉腰靠 + 充气脚蹬</td><td>宁波→布达佩斯长途飞行10h+，腰靠护腰，充气脚蹬让腿放平——经济舱也能半躺着睡。充气款塞包里不占地方</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>🍽️ 必吃清单</h2>
+
+  <div class="tw"><table>
+    <thead><tr><th>国家</th><th>必须吃</th><th>喝什么</th><th>甜点</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 匈牙利</td><td>Gulyás 炖牛肉、Lángos 炸油饼、Halászlé 渔民鱼汤、Töltött káposzta 填馅卷心菜</td><td>Tokaji 托卡伊甜酒、Fröccs 葡萄酒苏打水、Pálinka 水果白兰地</td><td>Dobos torta 多博斯蛋糕、Krémes 奶油千层</td></tr>
+      <tr><td>🇦🇹 奥地利</td><td>Wiener Schnitzel 炸肉排、Tafelspitz 清炖牛肉、Käsespätzle 奶酪面疙瘩</td><td>Melange 维也纳咖啡、Grüner Veltliner 绿维特利纳白葡萄酒</td><td>Sachertorte 萨赫蛋糕、Apfelstrudel 苹果卷</td></tr>
+      <tr><td>🇨🇿 捷克</td><td>Svíčková 酸奶油牛里脊、Vepřo knedlo zelo 烤猪肉馒头酸菜、Pečené koleno 烤猪膝</td><td>Pilsner Urquell 桶装啤酒、Becherovka 草药苦酒</td><td>Koláče 捷克甜馅饼（比 Trdelník 正宗一百倍）</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="warn"><strong>Trdelník（烟囱卷）不是捷克传统小吃！</strong>它是2010年代才在布拉格旅游区冒出来的商业产物，捷克本地人基本不吃。想吃真正的捷克甜点——<strong>koláče</strong>（甜馅饼），去本地面包房 Pekárna 买刚出炉的。</div>
+</section>
+
+<section>
+  <h2>⏰ 时差适应指南</h2>
+
+  <p>中欧夏令时 = 北京时间 - 6小时。向西飞比向东飞容易适应，但前3天还是会有感觉：</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>阶段</th><th>北京时间</th><th>当地时间</th><th>身体感受</th><th>策略</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Day 1 上午出发</strong></td><td>约 08:00 起飞</td><td>—</td><td>正常</td><td>飞机上尽量不睡，看电影看书</td></tr>
+      <tr><td><strong>Day 1 抵达</strong></td><td>次日 00:40</td><td>18:40</td><td>开始困</td><td>撑到当地时间 22:00 再睡。20:30 多瑙河边散步有助于保持清醒</td></tr>
+      <tr><td><strong>Day 2 早上</strong></td><td>约 13:00</td><td>约 07:00</td><td>可能 5-6 点就自然醒</td><td>不赖床，直接起来拍渔人堡晨光——这个时差其实是摄影福利</td></tr>
+      <tr><td><strong>Day 2-3 晚上</strong></td><td>次日 01:00-02:00</td><td>19:00-20:00</td><td>晚饭时开始犯困</td><td>这两天晚上不安排活动，吃完晚饭就回酒店。Day 3 也别喝太多酒，时差+酒精=秒睡</td></tr>
+      <tr><td><strong>Day 4-5 维也纳</strong></td><td>—</td><td>—</td><td>基本适应</td><td>可以恢复晚间活动——金色大厅音乐会刚好安排在 Day 5</td></tr>
+      <tr><td><strong>Day 6+</strong></td><td>—</td><td>—</td><td>完全适应</td><td>湖区和布拉格尽情玩，晚上不用顾忌</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>💡 旅拍摄影师最后的私藏建议</h2>
+
+  <blockquote>在这三国旅拍多年，有几件小事让我每次回来都觉得"还好我当时这样做了"：</blockquote>
+
+  <ol style="padding-left:20px;line-height:2.2;">
+    <li><strong>哈尔施塔特不要只拍明信片角度。</strong>所有人都站在同一个观景台按同一张照片。拍完那张之后，往镇子深处走——码头往南200米有个小码头，那里拍到的教堂+倒影+没人头，才是你真正想要的。</li>
+    <li><strong>布拉格查理大桥别只去一次。</strong>日出一次（没人）、白天一次（看雕塑细节）、深夜一次（灯光城堡）。三次看到的是三座不同的桥。</li>
+    <li><strong>布达佩斯夜游船选 19:00 那班。</strong>不是 20:00 也不是 21:00。19:00 出发刚好在河上看日落→蓝调时刻→全黑夜幕，一小时看三种光。</li>
+    <li><strong>四个人在维也纳咖啡馆里坐久一点。</strong>不要赶。维也纳咖啡馆文化的精髓是"一杯咖啡坐一个下午"。Café Central 或 Demel，每人点一杯 Melange，聊天、看报纸、看人——这就是维也纳。</li>
+    <li><strong>戈绍湖走到第二湖 Hinterer Gosausee。</strong>大部分人在 Vorderer Gosausee（前湖）拍完就走了。再往山里走 1.5 小时到 Hinterer Gosausee——那里的 Dachstein 冰川面前几乎没有人，是只属于你们的阿尔卑斯。</li>
+    <li><strong>留一个晚上不做任何计划。</strong>12天里留一晚空白——在萨尔茨堡老城随便找一家坐满当地人的餐厅，用 Google Translate 翻译菜单，点到什么吃什么。最好的旅行记忆往往来自计划外的角落。</li>
+  </ol>
+</section>
+
+</div></div><!-- /tab-tips -->
+
+<!-- ═══════════════ TAB: OVERVIEW ═══════════════ -->
+<div class="tab-content active" id="tab-overview"><div class="container">
+
+<section>
+  <h2>🗺️ 行程总览</h2>
+  <div class="tw"><table>
+    <thead><tr><th>日期</th><th>城市</th><th>酒店</th><th>核心安排</th><th>节奏</th></tr></thead>
+    <tbody>
+      <tr><td><strong>9/24 周四</strong></td><td>抵达布达佩斯</td><td>Prestige Hotel Budapest</td><td>多瑙河夜景</td><td>🛌 轻松</td></tr>
+      <tr><td><strong>9/25 周五</strong></td><td>布达佩斯</td><td>Prestige Hotel Budapest</td><td>城堡山 + 佩斯精华</td><td>🚶 适中</td></tr>
+      <tr><td><strong>9/26 周六</strong></td><td>布达佩斯</td><td>Prestige Hotel Budapest</td><td>温泉 + 废墟酒吧</td><td>🛁 放松</td></tr>
+      <tr><td><strong>9/27 周日</strong></td><td>→ 维也纳</td><td>Hotel Josefshof am Rathaus</td><td>上午火车，下午维也纳老城</td><td>🚂 交通日</td></tr>
+      <tr><td><strong>9/28 周一</strong></td><td>维也纳</td><td>Hotel Josefshof am Rathaus</td><td>美泉宫 + 美景宫 + 音乐会</td><td>🚶 适中</td></tr>
+      <tr><td><strong>9/29 周二</strong></td><td>→ 萨尔茨堡</td><td>master Mirabell</td><td>上午自由，傍晚火车</td><td>🛌 轻松</td></tr>
+      <tr><td><strong>9/30 周三</strong></td><td>湖区 Day Trip</td><td>master Mirabell</td><td>哈尔施塔特 + 戈绍湖 ⭐</td><td>⚡ 充实</td></tr>
+      <tr><td><strong>10/1 周四</strong></td><td>湖区 Day Trip</td><td>master Mirabell</td><td>圣沃尔夫冈 + 沙夫山</td><td>🚶 适中</td></tr>
+      <tr><td><strong>10/2 周五</strong></td><td>→ 布拉格</td><td>Old Royal Post Boutique Hotel</td><td>上午萨尔茨堡，下午火车</td><td>🚂 交通日</td></tr>
+      <tr><td><strong>10/3 周六</strong></td><td>布拉格</td><td>Old Royal Post Boutique Hotel</td><td>老城 + 犹太区 + 查理大桥</td><td>🚶 适中</td></tr>
+      <tr><td><strong>10/4 周日</strong></td><td>布拉格</td><td>Old Royal Post Boutique Hotel</td><td>城堡区 + 小城区</td><td>🚶 适中</td></tr>
+      <tr><td><strong>10/5 周一</strong></td><td>布拉格离境</td><td>—</td><td>11:00 航班 ✈️</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="tip"><strong>🕐 时差：</strong>中欧夏令时比北京晚 6 小时。前3天晚上会困得早（当地时间 20:00 = 北京次日 02:00），第4-5天基本倒好。<br>
+  <strong>👥 4人出行：</strong>布达佩斯 & 维也纳订 2 间房，萨尔茨堡 & 布拉格订两卧室公寓（4人同住更划算）。每个城市日都做了<strong>「轻松版 / 充实版」</strong>双版本切换。</div>
+</section>
+
+<section>
+  <h2>🏨 我们的酒店</h2>
+  <div class="tw"><table>
+    <thead><tr><th>城市</th><th>酒店</th><th>⭐</th><th>房型</th><th>晚数</th><th>总价</th><th>入住</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 布达佩斯</td><td><strong>Prestige Hotel Budapest</strong></td><td>★★★★</td><td>2间 × 3晚</td><td>3</td><td>¥9,316</td><td>9/24 → 9/27</td></tr>
+      <tr><td>🇦🇹 维也纳</td><td><strong>Hotel Josefshof am Rathaus</strong></td><td>★★★★</td><td>2间 × 2晚</td><td>2</td><td>¥5,755</td><td>9/27 → 9/29</td></tr>
+      <tr><td>🏔️ 萨尔茨堡</td><td><strong>master Mirabell</strong></td><td>★★★★</td><td>两卧室公寓 × 4晚</td><td>4</td><td>¥11,031</td><td>9/29 → 10/2</td></tr>
+      <tr><td>🇨🇿 布拉格</td><td><strong>Old Royal Post Boutique Hotel</strong></td><td>★★★★</td><td>两卧室公寓 × 3晚</td><td>3</td><td>¥5,458</td><td>10/2 → 10/5</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>📍 各酒店交通位置</h3>
+  <div class="tw"><table>
+    <thead><tr><th>酒店</th><th>最近地铁/车站</th><th>到核心景区</th><th>到火车站</th></tr></thead>
+    <tbody>
+      <tr><td>Prestige Hotel Budapest</td><td>🚇 Deák Ferenc tér（M1/M2/M3, 步行4分钟）</td><td>链桥 3分钟 · 国会大厦 10分钟</td><td>Keleti: M2 地铁 4站 7分钟</td></tr>
+      <tr><td>Hotel Josefshof am Rathaus</td><td>🚇 Rathaus（U2, 步行3分钟）</td><td>史蒂芬大教堂 15分钟 · 霍夫堡宫 12分钟</td><td>Hbf: Tram D 直达 15分钟</td></tr>
+      <tr><td>master Mirabell</td><td>🚉 Salzburg Hbf（步行5-7分钟）</td><td>米拉贝尔花园 2分钟 · 老城 10分钟</td><td>🚶 步行 5-7 分钟到 Hbf</td></tr>
+      <tr><td>Old Royal Post Boutique Hotel</td><td>🚋 Malostranské náměstí（Tram 22, 步行3分钟）</td><td>查理大桥 5分钟 · 城堡 15分钟</td><td>Praha hl.n.: Tram 22 直达 10分钟</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section>
+  <h2>🚂 城际火车</h2>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>路线</th><th>车型</th><th>耗时</th><th>人均€</th><th>购票</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>Budapest-Keleti → Wien Hbf</td><td>ÖBB Railjet</td><td>2h37m</td><td><strong>€14</strong></td><td><a href="https://www.oebb.at" target="_blank">oebb.at</a></td></tr>
+      <tr><td>2</td><td>Wien Hbf → Salzburg Hbf</td><td>ÖBB RJX</td><td>2h22m</td><td><strong>€17</strong></td><td><a href="https://www.oebb.at" target="_blank">oebb.at</a></td></tr>
+      <tr><td>3</td><td>Salzburg Hbf → Praha hl.n.</td><td>RJ+EC (Linz换乘)</td><td>5h25m</td><td><strong>€49</strong></td><td><a href="https://www.cd.cz" target="_blank">cd.cz</a></td></tr>
+    </tbody>
+  </table></div>
+  <p><strong>推荐班次：</strong>① RJ 66 9/27 09:40→12:21　② RJX 867 9/29 17:30→19:52　③ RJ 642→EC 110 10/2 08:11→14:10（林茨同站台换乘）</p>
+</section>
+
+<section>
+  <h2>📋 行前清单</h2>
+  <h3>💳 货币</h3>
+  <div class="tw"><table>
+    <thead><tr><th>国家</th><th>货币</th><th>建议</th></tr></thead>
+    <tbody>
+      <tr><td>🇭🇺 匈牙利</td><td>福林 HUF ≈370/€</td><td>机场 OTP 银行 ATM 取 €100 等值，<strong>远离 Euronet！</strong></td></tr>
+      <tr><td>🇦🇹 奥地利</td><td>欧元 EUR</td><td>带 €300-400 现金，湖区小店常不收卡</td></tr>
+      <tr><td>🇨🇿 捷克</td><td>克朗 CZK ≈25/€</td><td>到布拉格后银行 ATM 取现</td></tr>
+    </tbody>
+  </table></div>
+  <h3>📱 App</h3>
+  <p><strong>ÖBB Scotty</strong>（奥地利火车）· <strong>BudapestGO</strong> · <strong>WienMobil</strong> · <strong>PID Lítačka</strong>（布拉格公交）· <strong>Bolt</strong>（三国网约车）· <strong>Google Maps</strong>（离线地图）</p>
+  <h3>🚫 避坑</h3>
+  <p>Euronet ATM（汇率差 15-20%）· 街头出租车（只用 Bolt）· 布拉格广场餐厅（价格3倍）· Trdelník 烟囱卷（游客陷阱）· <strong>公交忘打票罚款 €40-50！</strong></p>
+</section>
+
+</div></div><!-- /tab-overview -->
+
+<footer>
+  🏰 奥匈捷三国12日深度旅行攻略 · 2026年9月24日 — 10月5日 · 4人出行<br>
+  火车票 <strong>8月上旬</strong>在 ÖBB / ČD 官网预订 ▸ 国会大厦导览立即去 jegymester.hu 预约<br>
+  🇭🇺 <em>Jó utat!</em> &nbsp; 🇦🇹 <em>Gute Reise!</em> &nbsp; 🇨🇿 <em>Šťastnou cestu!</em>
+</footer>
+
+<script>
+(function(){
+  // TAB SWITCHING
+  var btns=document.querySelectorAll('.navbar a[data-tab]');
+  var tabs=document.querySelectorAll('.tab-content');
+  btns.forEach(function(btn){
+    btn.addEventListener('click',function(e){
+      e.preventDefault();
+      var t=this.getAttribute('data-tab');
+      btns.forEach(function(b){b.classList.remove('active')});
+      this.classList.add('active');
+      tabs.forEach(function(p){p.classList.remove('active')});
+      var el=document.getElementById('tab-'+t);
+      if(el) el.classList.add('active');
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  });
+  function handleHash(){
+    var h=window.location.hash.replace('#tab-','');
+    if(!h) return;
+    var btn=document.querySelector('.navbar a[data-tab="'+h+'"]');
+    if(btn) btn.click();
+  }
+  window.addEventListener('hashchange',handleHash);
+  handleHash();
+
+  // PACE TOGGLE
+  document.querySelectorAll('.pace-toggle').forEach(function(toggle){
+    toggle.addEventListener('click',function(e){
+      if(e.target.tagName!=='BUTTON') return;
+      var day=e.target.getAttribute('data-day');
+      var pace=e.target.getAttribute('data-pace');
+      toggle.querySelectorAll('button').forEach(function(b){b.classList.remove('active')});
+      e.target.classList.add('active');
+      document.querySelectorAll('.schedule-variant[id^="'+day+'-"]').forEach(function(v){v.classList.remove('active')});
+      var target=document.getElementById(day+'-'+pace);
+      if(target) target.classList.add('active');
+    });
+  });
+
+  // BUDGET CALCULATOR
+  function parseNum(el){ var v=parseFloat(el.textContent.replace(/[^0-9.\-]/g,'')); return isNaN(v)?0:v; }
+  function fmt(n){ return n.toFixed(0); }
+
+  function recalc(){
+    // Collect all editable values
+    var eds=document.querySelectorAll('#tab-budget td.num[contenteditable="true"]');
+    var vals={};
+    eds.forEach(function(td,idx){ vals['e'+idx]=parseNum(td); });
+
+    // Map editable cells by position
+    // e0: 宁波→布达佩斯 pp, e1: 布拉格→上海 pp
+    // e2: Budapest→Wien train pp, e3: Wien→Salzburg train pp
+    // e4: Salzburg→Praha train pp, e5: Lake bus pp
+    // e6: Budapest pass pp, e7: Vienna pass pp, e8: Prague pass pp
+    // e9: Food pp, e10: Sightseeing pp, e11: Souvenir pp
+
+    var flight1pp=vals['e0'], flight2pp=vals['e1'];
+    var train1pp=vals['e2'], train2pp=vals['e3'], train3pp=vals['e4'], lakepp=vals['e5'];
+    var bpPass=vals['e6'], viePass=vals['e7'], prgPass=vals['e8'];
+    var foodpp=vals['e9'], sightpp=vals['e10'], souvpp=vals['e11'];
+
+    // 4x calculations
+    var flight1x4=flight1pp*4, flight2x4=flight2pp*4;
+    var train1x4=train1pp*4, train2x4=train2pp*4, train3x4=train3pp*4, lakex4=lakepp*4;
+    var bpx4=bpPass*4, viex4=viePass*4, prgx4=prgPass*4;
+    var foodx4=foodpp*4, sightx4=sightpp*4, souvx4=souvpp*4;
+
+    // Update 4x cells
+    var ids=['flight1x4','flight2x4','train1x4','train2x4','train3x4','lakex4','bpx4','viex4','prgx4','foodx4','sightx4','souvx4'];
+    var vals4=[flight1x4,flight2x4,train1x4,train2x4,train3x4,lakex4,bpx4,viex4,prgx4,foodx4,sightx4,souvx4];
+    ids.forEach(function(id,idx){
+      var el=document.getElementById(id); if(el) el.textContent=fmt(vals4[idx]);
+    });
+
+    // Subtotals
+    var flightPp=flight1pp+flight2pp, flightTotal=flight1x4+flight2x4;
+    var transPp=train1pp+train2pp+train3pp+lakepp+bpPass+viePass+prgPass;
+    var transTotal=train1x4+train2x4+train3x4+lakex4+bpx4+viex4+prgx4;
+    var dailyPp=foodpp+sightpp+souvpp, dailyTotal=foodx4+sightx4+souvx4;
+
+    // Accommodation (fixed from user data)
+    var accTotal=9316+5755+11031+5458; // 31560
+    var accPp=accTotal/4;
+    var accPps=[2329,1439,2758,1365]; // individual per-person for display
+
+    document.getElementById('flight-pp').textContent=fmt(flightPp);
+    document.getElementById('flight-total').textContent=fmt(flightTotal);
+    document.getElementById('trans-pp').textContent=fmt(transPp);
+    document.getElementById('trans-total').textContent=fmt(transTotal);
+    document.getElementById('daily-pp').textContent=fmt(dailyPp);
+    document.getElementById('daily-total').textContent=fmt(dailyTotal);
+    document.getElementById('acc-total').textContent=fmt(accTotal);
+    document.getElementById('acc-pp').textContent=fmt(accPp);
+
+    // Grand summary
+    var grandPp=flightPp+transPp+accPp+dailyPp;
+    var grandTotal=flightTotal+transTotal+accTotal+dailyTotal;
+
+    document.getElementById('sum-flight-pp').textContent=fmt(flightPp);
+    document.getElementById('sum-flight').textContent=fmt(flightTotal);
+    document.getElementById('sum-trans-pp').textContent=fmt(transPp);
+    document.getElementById('sum-trans').textContent=fmt(transTotal);
+    document.getElementById('sum-acc-pp').textContent=fmt(accPp);
+    document.getElementById('sum-acc').textContent=fmt(accTotal);
+    document.getElementById('sum-daily-pp').textContent=fmt(dailyPp);
+    document.getElementById('sum-daily').textContent=fmt(dailyTotal);
+    document.getElementById('grand-pp').textContent=fmt(grandPp);
+    document.getElementById('grand-total').textContent=fmt(grandTotal);
+  }
+
+  // Recalculate on blur of editable cells
+  document.querySelectorAll('#tab-budget td.num[contenteditable="true"]').forEach(function(td){
+    td.addEventListener('blur',recalc);
+    td.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); td.blur(); } });
+  });
+
+  // Initial calc
+  recalc();
+})();
+</script>
+
+</body>
+</html>
